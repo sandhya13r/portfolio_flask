@@ -1,0 +1,16 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f6f6f6;
+    color: #333;
+    text-align: center;
+    margin: 50px;
+}
+
+h1, h2 {
+    color: #2b6cb0;
+}
+
+a {
+    color: #2b6cb0;
+    text-decoration: none;
+}
